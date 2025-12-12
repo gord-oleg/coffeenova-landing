@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="uk">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CoffeeNova — кав’ярня</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#">CoffeeNova</a>
+
+      <button class="burger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" data-nav>
+        <a href="#services">Послуги</a>
+        <a href="#about">Про нас</a>
+        <a href="#contacts">Контакти</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1>Кава, з якої починається день</h1>
+          <p>Готуємо з доброго зерна, печемо десерти на місці. Забігайте на ранковий капучино або беріть з собою.</p>
+          <a class="btn" href="#contacts">Замовити напій</a>
+        </div>
+        <div class="hero__img" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <h2>Послуги</h2>
+        <p class="lead">Все потрібне для смачного старту дня — в одному місці.</p>
+        <div class="cards">
+          <article class="card">
+            <h3>Кава to-go</h3>
+            <p>3 хвилини і ви з гарячим напоєм</p>
+          </article>
+          <article class="card">
+            <h3>Сніданки</h3>
+            <p>Сендвічі, круасани, гранола</p>
+          </article>
+          <article class="card">
+            <h3>Десерти</h3>
+            <p>Чизкейки, брауні, сезонні новинки</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <h2>Про нас</h2>
+        <p class="lead">Ми любимо простоту, стабільний смак і теплу атмосферу.</p>
+        <p>CoffeeNova — це маленька кав’ярня біля дому. Ми працюємо з обсмажкою середнього профілю, щоб кава була
+          збалансованою, а смак — чистим.</p>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <div class="container">
+        <h2>Контакти</h2>
+        <p class="lead">Залиште заявку — ми підтвердимо замовлення і час.</p>
+        <div class="contacts">
+          <div>
+            <p><strong>Адреса:</strong> м. Київ, вул. Прикладна, 10</p>
+            <p><strong>Години:</strong> Пн–Пт 08:00–20:00, Сб–Нд 09:00–21:00</p>
+            <p><strong>Телефон:</strong> +380 00 000 00 00</p>
+          </div>
+
+          <form class="form">
+            <label>
+              Ім’я
+              <input type="text" placeholder="Ваше ім’я" required>
+            </label>
+            <label>
+              Телефон
+              <input type="tel" placeholder="+380..." required>
+            </label>
+            <label>
+              Повідомлення
+              <textarea placeholder="Що замовляєте?"></textarea>
+            </label>
+            <button class="btn" type="submit">Надіслати</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> CoffeeNova. Всі права захищено.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
